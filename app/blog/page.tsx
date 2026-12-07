@@ -16,6 +16,15 @@ export const metadata: Metadata = {
 // Only articles that exist. The old list had six placeholder posts linking to '#'.
 const BLOG_POSTS = [
   {
+    slug: "/facebook-group-answers-to-google-sheets/",
+    title: "How to Save Facebook Group Membership Answers to Google Sheets",
+    excerpt:
+      "Facebook removes answers once you approve a request. Save them by hand or automatically, with a sheet layout that works.",
+    category: "Guide",
+    date: "December 7, 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "/blog/facebook-group-email-consent/",
     title: "Can You Email Facebook Group Members? A Consent-First Guide",
     excerpt:

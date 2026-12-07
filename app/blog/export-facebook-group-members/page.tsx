@@ -82,7 +82,7 @@ export default function ExportMembersArticle() {
       <p>
         You can copy answers into a sheet by hand, which is fine for a handful of requests a week. Beyond that, a tool like
         GroupMailBox captures each request and its answers automatically while you review them and adds them to your Google
-        Sheet, so nothing is lost when you click Approve.
+        Sheet, so nothing is lost when you click Approve. Step-by-step: <Link href="/facebook-group-answers-to-google-sheets/">save membership answers to Google Sheets</Link>.
       </p>
 
       <h2>What about the members you already have?</h2>
