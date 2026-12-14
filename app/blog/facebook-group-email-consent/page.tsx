@@ -93,6 +93,10 @@ export default function ConsentArticle() {
         </tbody>
       </table>
 
+      <p>
+        Emailing people in the EU or UK? Read our <Link href="/blog/facebook-group-email-gdpr-guide/">GDPR guide for group admins</Link>.
+      </p>
+
       <h2>Why consent also helps you</h2>
       <p>
         Gmail and other providers watch how recipients react. Email that people asked for gets opened and answered; email they
