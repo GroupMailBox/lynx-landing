@@ -16,6 +16,15 @@ export const metadata: Metadata = {
 // Only articles that exist. The old list had six placeholder posts linking to '#'.
 const BLOG_POSTS = [
   {
+    slug: "/blog/facebook-group-email-gdpr-guide/",
+    title: "Facebook Group Email and GDPR: A Plain-English Guide for Admins",
+    excerpt:
+      "What GDPR and UK/EU email rules mean when you collect emails in membership questions: consent, records, unsubscribes and a checklist. Not legal advice.",
+    category: "Guide",
+    date: "December 14, 2026",
+    readTime: "7 min read",
+  },
+  {
     slug: "/blog/facebook-group-email-consent/",
     title: "Can You Email Facebook Group Members? A Consent-First Guide",
     excerpt:
